@@ -10,3 +10,6 @@ Aur
 .histfile
 .ssh
 .zcompdump
+.zcompdump-archlinux-5.9.2
+.zcompdump-archlinux-5.9.2.zwc
+.zsh_history
