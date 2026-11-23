@@ -5,3 +5,5 @@
 .local
 .dotfiles
 .config/mozilla
+.cargo
+Aur
