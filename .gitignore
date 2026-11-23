@@ -7,3 +7,6 @@
 .config/mozilla
 .cargo
 Aur
+.histfile
+.ssh
+.zcompdump
