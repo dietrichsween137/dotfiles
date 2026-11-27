@@ -1,0 +1,27 @@
+position = "Bottom"
+
+[animations]
+enabled = true
+
+[modules]
+left = [ "Workspaces" ]
+center = [ "WindowTitle" ]
+right = [ "SystemInfo", [ "Tempo", "Privacy", "Settings" ] ]
+
+[appearance]
+font_name = "FreeMono"
+background_color = "#282828"
+text_color = "#fbf1c7"
+primary_color = "#458588"
+success_color = "#98971a"
+warning_color = "#d79921"
+danger_color = "#cc241d"
+workspace_colors = [ "#98971a" ]
+
+[appearance.bar]
+margin = [0, 0, "xs", 0]
+padding = [0, "md"]
+
+[appearance.modules.default]
+radius = "md"
+border = { width = 1, color = "#928374" }
