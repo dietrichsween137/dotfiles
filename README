@@ -1,6 +1,11 @@
 Dotfiles
 
 (archinstall) hyprland
+nvim
 ashell
 zsh
+cliphist
+hyprpaper
+dunst
+fastfetch
 (aur) oh my zsh
