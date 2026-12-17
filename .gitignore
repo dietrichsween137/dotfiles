@@ -5,6 +5,7 @@
 .local
 .dotfiles
 .config/mozilla
+.config/dolphinrc
 .cargo
 Aur
 .histfile
