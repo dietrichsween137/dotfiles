@@ -112,4 +112,7 @@ fi
 source $ZSH/oh-my-zsh.sh
 
 alias dotfiles='/usr/bin/git --git-dir="$HOME/.dotfiles" --work-tree="$HOME"'
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ecdsa_dotfiles
+clear
 fastfetch
