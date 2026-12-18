@@ -1,0 +1,3 @@
+[submodule "/home/dietrich/.config/nvim"]
+	path = /home/dietrich/.config/nvim
+	url = git@github.com:dietrichsween137/kickstart.nvim.git
