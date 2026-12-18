@@ -15,4 +15,8 @@ Aur
 .zcompdump-archlinux-5.9.2.zwc
 .zsh_history
 .config/pulse
+.config/godot
+.config/aseprite
 Downloads/*
+Git/*
+Projects/*
