@@ -27,3 +27,4 @@ Projects/*
 .steampath
 .steampid
 Games/*
+.config/session/*
