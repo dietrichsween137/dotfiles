@@ -1,12 +1,15 @@
 window {
+padding: 15px;
 margin: 0px;
-border: 1px solid #928374;
-background-color: #282828;
+border: 2px solid #928374;
+border-radius: 15px;
+background: rgba(28, 28, 28, .99);
 }
 
 #input {
 margin: 5px;
 border: none;
+border-radius: 10px;
 color: #ebdbb2;
 background-color: #1d2021;
 }
@@ -18,8 +21,10 @@ background-color: #282828;
 }
 
 #outer-box {
-margin: 5px;
+margin: 15px;
 border: none;
+border-radius: 15px;
+padding: 15px
 background-color: #282828;
 }
 
@@ -36,4 +41,5 @@ color: #ebdbb2;
 
 #entry:selected {
 background-color: #1d2021;
+border-radius: 10px;
 }

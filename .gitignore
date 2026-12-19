@@ -20,3 +20,9 @@ Aur
 Downloads/*
 Git/*
 Projects/*
+.config/user-dirs.dirs
+.config/user-dirs.locale
+.pki/
+.steam/
+.steampath
+.steampid
